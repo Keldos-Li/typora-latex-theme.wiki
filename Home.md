@@ -6,7 +6,9 @@
 
 ## 安装
 
-1. 安装本主题前，**请确保您已经安装 Typora**. 如果您不清楚 Typora 是什么，这里有[一段介绍](常见问题/#什么是-typora)。如果您对 markdown 的语法还不了解，您可以从这里[获得帮助](常见问题/#什么是-markdown)。
+参见：[安装教程](https://github.com/Keldos-Li/typora-latex-theme/wiki/安装教程)
+
+1. 安装本主题前，**请确保您已经安装 Typora**. 如果您不清楚 Typora 是什么，这里有[一段介绍](https://github.com/Keldos-Li/typora-latex-theme/wiki/常见问题/#什么是-typora)。如果您对 markdown 的语法还不了解，您可以从这里[获得帮助](https://github.com/Keldos-Li/typora-latex-theme/wiki/常见问题/#什么是-markdown)。
 
 2. 前往本项目的 [release](https://github.com/Keldos-Li/typora-latex-theme/releases) 页面，然后下载适合您操作系统的最新版本压缩包。比如，如果您在使用 Windows 操作系统，您就应该下载 `latex-theme-windows.zip`. 
 
@@ -16,7 +18,7 @@
     
 ## 个性化设置
 
-参见：[个性化设置](个性化设置)
+参见：[个性化设置](https://github.com/Keldos-Li/typora-latex-theme/wiki/个性化设置)
 
 在完成安装后，您可以选择按照学校的要求或自己的喜好，对主题[个性化设置](个性化设置)。在 CSS 文件中，您可以根据代码中的注释提示修改变量取值，轻松地更换正文、标题等不同元素的字体、字号、行距、页边距等。您也可以考虑[使用我们提供的封面模板](个性化设置#使用封面)，或者手动[取消额外行距](个性化设置#取消额外行距)。
 
@@ -43,7 +45,7 @@
 
 ## 反馈与贡献
 
-参见：[贡献指南](贡献指南)
+参见：[贡献指南](https://github.com/Keldos-Li/typora-latex-theme/wiki/贡献指南)
 
 如果您在使用过程中遇到任何问题，或想为本项目做出任何贡献，请优先考虑：  
 * 前往 GitHub Discussions [发起讨论](https://github.com/Keldos-Li/typora-latex-theme/discussions/new)
